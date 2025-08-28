@@ -1,0 +1,13 @@
+{
+  "title": "Локализация",
+  "description": "Перевод текста на русский язык.",
+  "localization": {
+    "language": "Русский",
+    "locale": "ru"
+  },
+  "translation": {
+    "hello_world": "Привет, мир!",
+    "welcome_message": "Добро пожаловать в наше приложение!",
+    "goodbye_message": "До свидания!"
+  }
+}

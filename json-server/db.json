@@ -1,0 +1,88 @@
+{
+  "shop": [
+    {
+      "id": "1",
+      "name": "iPhone 16 Pro Max",
+      "price": "12000000",
+      "desc": "Apple'ning eng yangi flagman smartfoni – Titanium korpus, A17 Pro chip, 5x zoom kamera.",
+      "images": [
+        "https://www.att.com/scmsassets/global/devices/phones/apple/apple-iphone-16-pro-max/defaultimage/desert-titanium-hero-zoom.png",
+        "https://www.att.com/scmsassets/global/devices/phones/apple/apple-iphone-16-pro-max/defaultimage/desert-titanium-hero-zoom.png"
+      ],
+      "category": "Iphone",
+      "location": "Toshkent",
+      "phone": "998901234567",
+      "username": "Jamshid",
+      "useremail": "jamshidqayimov@gmail.com",
+      "status": "noactive"
+    },
+    {
+      "id": "1748689701108",
+      "name": "Samsung S25 Ultra",
+      "price": "15000000",
+      "desc": "Eng so‘nggi texnologiyalarni o‘zida mujassam etgan Samsung Galaxy S25 Ultra – bu nafaqat smartfon, balki sizning qulay hayotingiz uchun mukammal hamroh!",
+      "images": [
+        "https://api.uzpin.games/media/uploads/7c585e66-e0ad-41b0-b22b-61cccba916af.jpg",
+        "https://api.uzpin.games/media/uploads/6fea7936-b924-4c45-b97c-49efcda78da8.jpg",
+        "https://api.uzpin.games/media/uploads/98caf640-63d8-4fd1-a161-f1cd4ef13caa.jpg"
+      ],
+      "category": "Telephone",
+      "location": "Buxoro",
+      "phone": "998918273977",
+      "username": "Sardor",
+      "useremail": "Sardorakhtamov@gmail.com",
+      "status": "active"
+    },
+    {
+      "id": "1748690057186",
+      "name": "Samsung A56",
+      "price": "6000000",
+      "desc": "Samsung Galaxy A56 – bu nafis dizayn, zamonaviy texnologiya va qulay narxni o‘zida mujassam etgan ideal smartfon. A-seriyaning so‘nggi vakili sifatida, u kuchli ishlash, yuqori sifatli kamera va uzoq muddatli batareyasi bilan ajralib turadi.",
+      "images": [
+        "https://api.uzpin.games/media/uploads/b41a4ff8-f147-446e-a997-da2c4e1592b6.jpg",
+        "https://api.uzpin.games/media/uploads/22a98688-c447-42af-b36a-15af7e331def.jpg",
+        "https://api.uzpin.games/media/uploads/d803665a-24a7-4bcc-9241-537b73666710.jpg"
+      ],
+      "category": "Samsung",
+      "location": "Toshkent",
+      "phone": "998918270330",
+      "username": "Alisher",
+      "useremail": "Alisherhikmatov1@gmail.com",
+      "status": "active"
+    },
+    {
+      "id": "1748690640851",
+      "name": "Mackbook",
+      "price": "16000000",
+      "desc": "Apple MacBook – bu nafis dizayn va yuqori unumdorlikni o‘zida mujassam etgan zamonaviy noutbuk. Ish, o‘qish, dizayn, dasturlash va kundalik hayotda maksimal qulaylik uchun yaratilgan.",
+      "images": [
+        "https://api.uzpin.games/media/uploads/8806efc1-2494-4921-ae8c-1b07d4ca1eda.png",
+        "https://api.uzpin.games/media/uploads/65676149-81ef-4bf4-81f1-6a44d74a9bc2.jpg",
+        "https://api.uzpin.games/media/uploads/52763e2b-6f23-490d-9588-29bad2fae792.jpg"
+      ],
+      "category": "Computers",
+      "location": "Samarqand",
+      "phone": "998987743977",
+      "username": "Aziz",
+      "useremail": "shokirjonovaziz94@gmail.com",
+      "status": "active"
+    },
+    {
+      "id": "1748862857165",
+      "name": "xiomi",
+      "price": "500000",
+      "desc": "fasfasfenuufnsd0nufuasdonfadsfouasudfaodfao",
+      "images": [
+        "https://api.uzpin.games/media/uploads/0579fa14-e3a6-4310-861a-3fd2991cd514.jpg",
+        "https://api.uzpin.games/media/uploads/2e0eaa3d-d6d4-4ebf-b314-5649234733c0.jpg",
+        "https://api.uzpin.games/media/uploads/0a47a54e-00b6-4e91-ab11-af66ba4aa89f.jpg"
+      ],
+      "category": "Redmi",
+      "location": "Buxoro",
+      "phone": "998918343977",
+      "username": "Sardor",
+      "useremail": "sardorakhtamov@gmail.com",
+      "status": "active"
+    }
+  ]
+}
